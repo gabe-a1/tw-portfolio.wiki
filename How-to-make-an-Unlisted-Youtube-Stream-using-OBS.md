@@ -1,5 +1,7 @@
-# Concept - How to make an Unlisted Youtube Stream using OBS
-OBS is a free, accessible software for recording gameplay and other media on your desktop. Long OBS recordings can take up significant disk space on your computer, so a recommended alternative to store these recordings is to host your OBS footage onto Youtube Studio as an Unlisted Stream Replay. The "Unlisted" privacy setting ensures that your livestream recording cannot viewed by the public, but can still be privately shared with friends by sharing a link.
+> **Disclaimer: This is a sample document for @gabe-a1's technical writing portfolio. @gabe-a1 is not affiliated with Youtube or OBS. This document is for example purposes only, and content may be incorrect/outdated as of June 24, 2023.**
+
+# Concept - How to make an Unlisted Youtube Stream with OBS
+OBS is a free software for recording gameplay and other media on your desktop. Long OBS recordings can take up significant disk space on your computer, but you can save this disk space by instead storing your recordings to Youtube Studio as an Unlisted Stream Replay. This "Unlisted" privacy setting hides your livestream/recording to the public, but still allows it to be shared with friends by sharing a link.
 
 ## Table of Contents
 ### [Task 1](#task-1---set-up-your-audio-microphone-and-gameplay-sources-on-obs) - Add your Audio, Microphone, and Gameplay Sources on OBS
@@ -10,15 +12,14 @@ OBS is a free, accessible software for recording gameplay and other media on you
 
 ### [Reference](#reference) - Recommended Video and Output Settings
 
----
 
 # Task 1 - Add your Audio, Microphone, and Gameplay Sources on OBS
 **Prerequisite -** Navigate to [obsproject.com](https://obsproject.com) and download the latest release of OBS Studio for your computer's operating system.
 
-1. After launching OBS, create and name a scene by clicking `+` from the `Scenes` panel.
+1. Launching OBS, create and name a scene by clicking `+` from the `Scenes` panel.
 2. Create and name 3 Sources for this scene by clicking `+` from the `Sources` panel.
    * Click `Audio Input Capture` to add your microphone.
-   * Click `Audio Output Capture` to add your desktop audio
+   * Click `Audio Output Capture` to add your desktop audio.
    * Click `Game Capture` to add your gameplay footage. 
   
 <img src="https://i.imgur.com/MkfXlTZ.png"  width="600" height="400">
@@ -33,12 +34,12 @@ OBS is a free, accessible software for recording gameplay and other media on you
 4. A properties window will prompt you to select a device for that source.
     * For the `Audio Input Capture` and `Audio Output Capture` sources, click the `Device` dropdown menu and select your device corresponding to the source type. Click Ok.
     * For the `Game Capture` source, click `Mode` > `Capture any fullscreen application` > `OK`.
-      * If your game is not a fullscreen application, set `Mode` to `Capture Specific Window`, launch your game, then select your game from the `Window` dropdown menu.
+      * If your game is not a fullscreen application, click > `Mode` > `Capture Specific Window`, launch your game, then select your game from the `Window` dropdown menu.
 
 <img src="https://i.imgur.com/1iYjd4p.png"  width="640" height="320">
 
 ## Result
-Upon launching your game, a Live preview of your desktop footage will appear in the OBS preview screen with your audio levels displayed in the `Audio Mixer` section. You are now ready to configure your stream and video settings for OBS and Youtube. 
+Upon launching your game, a live preview of your gameplay footage will appear in the OBS preview screen with your audio levels displayed in the `Audio Mixer` section. You are now ready to configure your stream and video settings for OBS and Youtube. 
 
 <img src="https://i.imgur.com/CIKS55c.png"  width="600" height="400">
 
