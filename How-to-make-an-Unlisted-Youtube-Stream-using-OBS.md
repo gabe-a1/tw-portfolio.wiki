@@ -43,7 +43,7 @@ Upon launching your game, a live preview of your gameplay footage will appear in
 
 <img src="https://i.imgur.com/CIKS55c.png"  width="600" height="400">
 
----
+
 
 # Task 2 - Configure your Youtube and OBS Settings
 **Prerequisite -** Create a [Youtube account](https://support.google.com/youtube/answer/161805?hl=en&co=GENIE.Platform%3DDesktop&oco=1) that will host your stream recordings.
@@ -74,7 +74,7 @@ Upon launching your game, a live preview of your gameplay footage will appear in
 ## Result
 * Your OBS footage can now be streamed to Youtube with the appropriate privacy and video settings.
 
----
+
 
 # Task 3 - Start your Unlisted Stream
 
@@ -92,7 +92,7 @@ Upon launching your game, a live preview of your gameplay footage will appear in
 
 
 
----
+
 
 
 # Reference
