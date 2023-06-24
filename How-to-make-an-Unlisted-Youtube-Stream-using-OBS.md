@@ -16,7 +16,7 @@ OBS is a free software for recording gameplay and other media on your desktop. L
 # Task 1 - Add your Audio, Microphone, and Gameplay Sources on OBS
 **Prerequisite -** Navigate to [obsproject.com](https://obsproject.com) and download the latest release of OBS Studio for your computer's operating system.
 
-1. Launching OBS, create and name a scene by clicking `+` from the `Scenes` panel.
+1. Launch OBS, create and name a scene by clicking `+` from the `Scenes` panel.
 2. Create and name 3 Sources for this scene by clicking `+` from the `Sources` panel.
    * Click `Audio Input Capture` to add your microphone.
    * Click `Audio Output Capture` to add your desktop audio.
