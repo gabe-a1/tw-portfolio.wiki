@@ -1,7 +1,7 @@
 > **Disclaimer: This is a sample document for @gabe-a1's technical writing portfolio. @gabe-a1 is not affiliated with Youtube or OBS. This document is for example purposes only, and content may be incorrect/outdated as of June 24, 2023.**
 
 # Concept - How to make an Unlisted Youtube Stream with OBS
-OBS is a free software for recording gameplay and other media on your desktop. Long OBS recordings can take up significant disk space on your computer, but you can avoid this by storing your recordings as _Unlisted_ Stream Replay on Youtube. The Unlisted privacy setting hides your livestream/recording to the public while still allowing you to share it with friends as a video link.
+OBS is a free software for recording gameplay and other media on your desktop. Long OBS recordings can take up significant disk space on your computer, but you can avoid this by storing your recordings as _Unlisted_ Stream Replay on Youtube. The Unlisted privacy setting hides your livestream/recording to the public while still allowing it to be shared with friends by sharing a link.
 
 ## Table of Contents
 [**Task 1**](#task-1---add-your-audio-microphone-and-gameplay-sources-on-obs) - Add your Audio, Microphone, and Gameplay Sources on OBS
@@ -22,21 +22,21 @@ OBS is a free software for recording gameplay and other media on your desktop. L
    * Click `Audio Output Capture` to add your desktop audio.
    * Click `Game Capture` to add your gameplay footage. 
   
-<img src="https://i.imgur.com/MkfXlTZ.png"  width="600" height="400">
+<img src="https://i.imgur.com/MkfXlTZ.png"  width="680" height="400">
 
 
 
 
 3. Name your source, then click OK.
 
-<img src="https://i.imgur.com/qzcbptN.png" width="320" height="320">
+<img src="https://i.imgur.com/qzcbptN.png" width="360" height="360">
 
 4. A properties window prompts you to select a device for that source.
     * For the `Audio Input Capture` and `Audio Output Capture` sources, click `Device`, then select your device corresponding to the source type. Click Ok.
     * For the `Game Capture` source, click `Mode` > `Capture any fullscreen application` > `OK`.
       * If your game is not a fullscreen application, click > `Mode` > `Capture Specific Window`, launch your game, then select your game from the `Window` dropdown menu. Click Ok.
 
-<img src="https://i.imgur.com/1iYjd4p.png"  width="640" height="320">
+<img src="https://i.imgur.com/1iYjd4p.png"  width="750" height="360">
 
 ## Result
 Upon launching your game, a live preview of your gameplay footage appears in the OBS `Preview Screen` with your audio levels displayed in the `Audio Mixer` section. You are now ready to configure your settings for OBS and Youtube. 
@@ -59,7 +59,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 3. Set your stream visibility to Unlisted by clicking `Edit`, then scrolling down to click `Visibility` > `Unlisted` > `Done` > `Save`.
 
-<img src="https://i.imgur.com/CfmeHBe.png"  width="550" height="360">
+<img src="https://i.imgur.com/CfmeHBe.png"  width="780" height="480">
 
 4. Copy the `Stream Key` to your clipboard by clicking `Copy`. **Do not share your Stream Key with anyone.**
 
@@ -67,7 +67,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 6. While at the `Stream` settings menu, Click `Service` > `Youtube - RTMPS` > `OK`. Your OBS preview is now connected to your Youtube account.
 
-<img src="https://i.imgur.com/baDuJi0.png"  width="780" height="400">
+<img src="https://i.imgur.com/baDuJi0.png"  width="820" height="420">
 
 7.  Configure your stream's video quality settings by clicking `File` > `Settings` > `Output` or `Video`, then input the recommended [settings](#reference) for these menus.
 
@@ -89,7 +89,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
  * When you stop your stream, a replay of the stream is stored at [Channel Dashboard](https://studio.youtube.com) > `Content` > `Live` .
 * View and share this Stream Replay by clicking on it from the `Live` list, then by clicking or copying the blue `Video Link`.
 
-<img src="https://i.imgur.com/FduteCy.png"  width="550" height="400">
+<img src="https://i.imgur.com/FduteCy.png"  width="650" height="480">
 
 
 
