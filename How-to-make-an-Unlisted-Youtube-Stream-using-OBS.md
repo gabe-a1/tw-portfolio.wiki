@@ -32,9 +32,9 @@ OBS is a free software for recording gameplay and other media on your desktop. L
 <img src="https://i.imgur.com/qzcbptN.png" width="360" height="360">
 
 4. A properties window prompts you to select a device for that source.
-    * For the `Audio Input Capture` and `Audio Output Capture` sources, click `Device`, then select your device corresponding to the source type. Click Ok.
+    * For the `Audio Input Capture` and `Audio Output Capture` sources, click `Device`, then select your device corresponding to the source type. Click OK.
     * For the `Game Capture` source, click `Mode` > `Capture any fullscreen application` > `OK`.
-      * If your game is not a fullscreen application, click > `Mode` > `Capture Specific Window`, launch your game, then select your game from the `Window` dropdown menu. Click Ok.
+      * If your game is not a fullscreen application, click > `Mode` > `Capture Specific Window`, launch your game, then select your game from the `Window` dropdown menu. Click OK.
 
 <img src="https://i.imgur.com/1iYjd4p.png"  width="750" height="360">
 
