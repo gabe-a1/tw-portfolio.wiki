@@ -11,14 +11,14 @@ Day 1 - ************************************Friday June 30, 6pm-10pm Mountain Ti
 Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 # Table of  Contents
-1. [Signing up for the Tournament](#signing-up-for-the-tournament) 
+1. [Pre-Tournament-Steps](#Pre-Tournament-Steps) 
 2. [Task 1 - Setting Up Your 2v2 Match](#task-1---setting-up-your-2v2-match)
 3. [Task 2 - Set Your Lobby Settings and Pick a Map](#task-2---set-your-lobby-settings-and-pick-a-map)
 4. [Task 3 - Submit Your Game Results and Find Your Next Matches](#task-3---submit-your-game-results-and-find-your-next-matches)
 5. [Task 4 - 5v5 Matches](#task-4---5v5-matches)
 6. [FAQ](#faq)
 
-# Signing up for the Tournament
+# Pre-Tournament Steps
 
 1. Fill out the [Registration Form.](https://forms.gle/XSKA1KYNgc2u7EtGA)
 2. Wait for a discord server mention that will notify you of your registration status.
