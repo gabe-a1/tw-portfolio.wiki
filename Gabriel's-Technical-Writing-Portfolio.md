@@ -11,6 +11,6 @@ Thank you for taking the time to view my technical writing samples.
 
 ### **Project 2**: [Red Key Tournament Procedure](https://github.com/gabe-a1/tw-portfolio/wiki/Red-Key-Tournament-Procedure)
 
-**Context**: This procedure document helped me manage a complex online gaming tournament of over 100 contestants. This tournament's format had  never been done before, so I had to create original resources and logistical plans to run the tournament smoothly. This procedure document was a key facilitator for this tournament since it guided contestants through the tournament system and eased the workload on my team of tournament organizers. I implemented the same writing skills from **Project 1** but catered the writing style to be more casual due to my easygoing relationship with this community.
+**Context**: This procedure document helped me manage a complex online gaming tournament of over 100 contestants. This tournament's format had  never been done before, so I had to create original resources and logistical plans to run the tournament smoothly. This procedure document was a key facilitator for the tournament since it guided contestants through the tournament system and eased the workload on my team of tournament organizers. I implemented the same writing skills from **Project 1** but catered the writing style to be more casual due to my easygoing relationship with this community.
 
 
