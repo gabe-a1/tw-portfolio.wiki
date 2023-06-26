@@ -87,7 +87,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 ## Result
  *   The Youtube Livestream Page shows a live replay of your OBS footage. 
  * When you stop your stream, a replay of the stream is stored at [Channel Dashboard](https://studio.youtube.com) > `Content` > `Live` .
-* View and share this Stream Replay by clicking on it from the `Live` list, then by clicking or copying the blue `Video Link`.
+* View and share this Stream Replay by clicking on it from the `Live` list, then click or copy the blue `Video Link`.
 
 <img src="https://i.imgur.com/FduteCy.png"  width="650" height="480">
 
