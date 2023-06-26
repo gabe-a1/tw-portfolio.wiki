@@ -96,7 +96,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 
 # Reference
-### Recommended `Video` and `Output` settings according to [Youtube Help](https://support.google.com/youtube/answer/2853702?hl=en).
+### Recommended `Video` and `Output` settings for OBS according to [Youtube Help](https://support.google.com/youtube/answer/2853702?hl=en).
 
 |Your Desired Resolution and Framerate| Video: Output (Scaled) Resolution |Video: Common FPS Values|Output: Video Bitrate (Kbps)*|
 |:---:|:---:|:---:|:---:|
@@ -111,4 +111,4 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 |4K 60fps|3840x2160|60|20,000-51,000|
 
 
-*Choose a number within this range.*Choose a number within this range.
+*Choose a number within this range.
