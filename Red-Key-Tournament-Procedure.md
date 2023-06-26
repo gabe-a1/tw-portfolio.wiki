@@ -4,7 +4,7 @@
 
 Red Key is a Valorant tournament based on the Blue Lock rival games. A duo signs up to play a 2v2, then the winning duo steals a player from the enemy team to form a team of 3. This player-stealing sequence repeats until a team of 5 is made, with the remaining teams of 5 facing off for a $100 CAD cash prize.
 
-********************************Tournament Date:********************************
+********************************Tournament Dates:********************************
 
 Day 1 - ************************************Friday June 30, 6pm-10pm Mountain Time************************************
 
@@ -18,7 +18,7 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 5. [Task 4 - 5v5 Matches](#task-4---5v5-matches)
 6. [FAQ](#faq)
 
-# Pre-Tournament Procedure
+# Signing up for the Tournament
 
 1. Fill out the [Registration Form.](https://forms.gle/XSKA1KYNgc2u7EtGA)
 2. Wait for a discord server mention that will notify you of your registration status.
@@ -36,15 +36,15 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 1. Open the [Red Key Info Sheet.](https://docs.google.com/spreadsheets/d/1nLfmICisZxj8IzHyn1UOjoEzWyfllhkBUrfuq8IhesQ/edit#gid=0)
 2. At the `Roster Table`, find your Valorant ID and Team No. using `Ctrl+F`. 
-3. You will play a 2v2 against the team next to you with the same highlight color.
+3. Play a 2v2 against the team next to you with the same highlight color.
     
  *Ex.*
     
 
 ![Untitled](https://i.imgur.com/G2WQbVN.png)
 
-1. Find your opponent’s contact info by clicking `Discord Contact` at the bottom of the Info Sheet. 
-2. Mention them in the `#find-a-game` text channel to exchange info and get in a custom lobby.
+4. Find your opponent’s contact info by clicking `Discord Contact` at the bottom of the Info Sheet. 
+5. Mention them in the `#find-a-game` text channel to exchange info and get in a custom lobby.
 
 ## Task 2 - Set Your Lobby Settings and Pick a Map
 
@@ -52,14 +52,14 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 ![Untitled](https://i.imgur.com/Vtz22IV.png)
 
-1. Ban and choose a map with the following steps
+2. Ban and choose a map with the following steps
     1. Team A bans first.
     2. Team B bans Second.
     3. Teams take turns banning **until there are two maps left**.
     4. Team B picks what **map** to play on.
     5. Team A picks what **side** to play on.
-2. Start your match at 6pm MT.
-3. Win.
+3. Start your match at 6pm MT.
+4. Win.
 
 ## Task 3 - Submit Your Game Results and Find Your Next Matches
 
@@ -70,22 +70,17 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 > 
 > *Ex. "Team 1 beat Team 2 and steals whatisbracking#1234”*
 > 
-1. Include a screenshot of the end-game scoreboard for verification. Your team will be shortly updated in the `Roster Table`.
-2. Challenge another team from the `Roster Table` that has the same number of players as you.
-3. You may start your match as soon as both teams are ready, then submit your game results with the same format as earlier.
-4. **You are done for the day once you have a team of 5**. Stay in contact with your team and be back for your 5v5 match tomorrow at 6pm MT.
+2. Include a screenshot of the end-game scoreboard for verification. Your team will be shortly updated in the `Roster Table`.
+3. Challenge another team from the `Roster Table` that has the same number of players as you.
+4. You may start your match as soon as both teams are ready, then submit your game results with the same format as earlier.
+5. **You are done for the day once you have a team of 5**. Stay in contact with your team and be back for your 5v5 match tomorrow at 6pm MT.
 
 ## Task 4 - 5v5 Matches
 
-Tournament standings can be seen next to the roster table. There are no more roster swaps aside from emergency substitutions. Make it to the end of the tournament by winning a:
-
-1. A Bo1 
-2. Semi finals Bo1 
-3. Grand Finals Bo3. 
-
-using the same lobby setup from previous games, and a results submission into `#redkey-submissions` with the format
-
-> `Team X` beat `Team Y`
+1. View your position in the tournament bracket next to the roster table.
+2. Make it through the tournament by winning a Bo1, a Semi Finals Bo1, and a Grand Finals Bo3.
+  * Use the same lobby setup and results submission format from previous gamesfrom previous games, 
+> _Ex._ `Team X` beat `Team Y`
 
 
 ---
