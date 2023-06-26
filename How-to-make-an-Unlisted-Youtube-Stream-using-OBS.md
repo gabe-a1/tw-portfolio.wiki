@@ -53,7 +53,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 <img src="https://i.imgur.com/619NODN.png"  width="329" height="260">
 
-   * If it's your first time opening the Livestream Page, you will be greeted with several settings prompts. For these prompts, click `Start  (Right now)` > `Go (Streaming Software)` > `No, it's not made for kids` > `Save`.
+   * If it's your first time opening the Livestream Page, you will be greeted with several settings prompts. For these prompts, click `Start (Right now)` > `Go (Streaming Software)` > `No, it's not made for kids` > `Save`.
 
 
 
