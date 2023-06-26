@@ -3,7 +3,7 @@ Thank you for taking the time to view my technical writing samples.
 
 ### **Project 1**: [How-to-make-an-Unlisted-Youtube-Stream-using-OBS](https://github.com/gabe-a1/tw-portfolio/wiki/How-to-make-an-Unlisted-Youtube-Stream-using-OBS)
 
-**Context**: This how-to guide was a practice document that helped me get familiar with Markdown, HTML, photo editing, and writing while following a [style guide](https://decapcms.org/docs/writing-style-guide/).
+**Context**: This technical how-to guide was a practice document that helped me get familiar with Markdown, HTML, photo editing, and writing while following a [style guide](https://decapcms.org/docs/writing-style-guide/).
 
 
 
