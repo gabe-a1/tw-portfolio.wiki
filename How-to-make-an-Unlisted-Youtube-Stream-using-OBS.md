@@ -57,7 +57,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 
 
-3. Set your stream visibility to Unlisted by clicking `Edit`, then scrolling down to click `Visibility` > `Unlisted` > `Done` > `Save`.
+3. Set your stream visibility to Unlisted by clicking `Edit`, then scroll down to click `Visibility` > `Unlisted` > `Done` > `Save`.
 
 <img src="https://i.imgur.com/CfmeHBe.png"  width="780" height="480">
 
