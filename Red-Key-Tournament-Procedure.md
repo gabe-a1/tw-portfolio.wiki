@@ -36,7 +36,7 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 1. Open the [Red Key Info Sheet.](https://docs.google.com/spreadsheets/d/1nLfmICisZxj8IzHyn1UOjoEzWyfllhkBUrfuq8IhesQ/edit#gid=0)
 2. At the `Roster Table`, find your Valorant ID and Team No. using `Ctrl+F`. 
-3. Play a 2v2 against the team next to you with the same highlight color.
+3. You will play a 2v2 against the team next to you with the same highlight color.
     
  *Ex.*
     
