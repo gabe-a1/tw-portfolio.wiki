@@ -22,7 +22,7 @@ OBS is a free software for recording gameplay and other media on your desktop. L
    * Click `Audio Output Capture` to add your desktop audio.
    * Click `Game Capture` to add your gameplay footage. 
   
-<img src="https://i.imgur.com/MkfXlTZ.png"  width="680" height="400">
+<img src="https://i.imgur.com/STzHQBS.png"  width="680" height="400">
 
 
 
@@ -51,7 +51,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 1. Navigate to the Youtube [Channel Dashboard](https://studio.youtube.com) and log in to your Youtube account.
 2. At the Channel Dashboard, click `CREATE` > `Go live` to open the Livestream page. 
 
-<img src="https://i.imgur.com/wM6uBaA.png"  width="450" height="360">
+<img src="https://i.imgur.com/619NODN.png"  width="329" height="260">
 
    * If it's your first time opening the Livestream Page, you will be greeted with several settings prompts. For these prompts, click `Start  (Right now)` > `Go (Streaming Software)` > `No, it's not made for kids` > `Save`.
 
@@ -111,4 +111,4 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 |4K 60fps|3840x2160|60|20,000-51,000|
 
 
-*Choose a number within this range.
+*Choose a number within this range.*Choose a number within this range.
