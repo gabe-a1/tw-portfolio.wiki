@@ -49,7 +49,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 **Prerequisite -** Create a [Youtube account](https://support.google.com/youtube/answer/161805?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 
 1. Navigate to the Youtube [Channel Dashboard](https://studio.youtube.com) and log in to your Youtube account.
-2. At the Channel Dashboard, click `CREATE` > `Go live` to open the Livestream page. 
+2. At the Channel Dashboard, click `CREATE` > `Go live` to open the Livestream Page. 
 
 <img src="https://i.imgur.com/619NODN.png"  width="329" height="260">
 
@@ -57,7 +57,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 
 
-3. Set your stream visibility to Unlisted by clicking `Edit`, then scroll down to click `Visibility` > `Unlisted` > `Done` > `Save`.
+3. Set your Stream visibility to Unlisted by clicking `Edit`, then scroll down to click `Visibility` > `Unlisted` > `Done` > `Save`.
 
 <img src="https://i.imgur.com/CfmeHBe.png"  width="780" height="480">
 
@@ -69,7 +69,7 @@ Upon launching your game, a live preview of your gameplay footage appears in the
 
 <img src="https://i.imgur.com/baDuJi0.png"  width="820" height="420">
 
-7.  Configure your stream's video quality settings by clicking `File` > `Settings` > `Output` or `Video`, then input the recommended [settings](#reference) for these menus.
+7.  Configure your Stream's video quality settings by clicking `File` > `Settings` > `Output` or `Video`, then input the recommended [settings](#reference) for these menus.
 
 
 ## Result
@@ -85,8 +85,8 @@ Upon launching your game, a live preview of your gameplay footage appears in the
    
 
 ## Result
- *   The Youtube Livestream Page shows a live replay of your OBS footage. 
- * When you stop your stream, a replay of the stream is stored at [Channel Dashboard](https://studio.youtube.com) > `Content` > `Live` .
+* The Youtube Livestream Page shows a live replay of your OBS footage. 
+* When you stop your stream, a Stream Replay is stored at [Channel Dashboard](https://studio.youtube.com) > `Content` > `Live` .
 * View and share this Stream Replay by clicking on it from the `Live` list, then click or copy the blue `Video Link`.
 
 <img src="https://i.imgur.com/FduteCy.png"  width="650" height="480">
