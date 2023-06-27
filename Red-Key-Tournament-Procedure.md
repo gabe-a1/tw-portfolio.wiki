@@ -54,7 +54,7 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 2. Ban and choose a map with the following steps
     1. Team A bans first.
-    2. Team B bans Second.
+    2. Team B bans second.
     3. Teams take turns banning **until there are two maps left**.
     4. Team B picks what **map** to play on.
     5. Team A picks what **side** to play on.
@@ -79,7 +79,7 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 1. View your position in the tournament bracket next to the roster table.
 2. Make it through the tournament by winning a Bo1, a Semi Finals Bo1, and a Grand Finals Bo3.
-  * Use the same lobby setup and results submission format from previous gamesfrom previous games, 
+  * Use the same lobby setup and results submission format from previous games, 
 > _Ex._ `Team X` beat `Team Y`
 
 
@@ -89,11 +89,11 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 
 ### Q: My duo partner is absent for the 2v2. Can I get a substitution to play the 2v2?
 
-A: If you or your duo are absent at June 30 ~5:44pm MT, you’ll be taken out of the tournament and replaced with a reserve team. Otherwise, you're allowed to swap out your teammate before June 29 11:59pm MT: Just tell me who you're replacing and submit the [google form](https://forms.gle/XSKA1KYNgc2u7EtGA) again.
+A: If you or your duo are absent at June 30 ~5:44pm MT, you’ll be taken out of the tournament and replaced with a reserve team. Otherwise, you're allowed to swap out your teammate before June 29 11:59pm MT: Just tell me who you're replacing and resubmit the [google form](https://forms.gle/XSKA1KYNgc2u7EtGA) again.
 
 ### Q: One of my teammates is absent for a 3v3, 4v4, or 5v5 match. Can I get a substitution?
 
-A: Yes. Preferably sub-in a player that was already in the tournament (we’re pretending that you picked that eliminated player instead of your absent teammate), but if we’re behind schedule you can just sub-in one of your friends.
+A: Yes. Preferably sub-in a player that was already in the tournament (we’re pretending that you picked that eliminated player instead of your absent teammate), but if we’re behind schedule you can sub-in one of your friends.
 
 ### Q: I’m Reserve Player. How do I know when I’ll be substituted in?
 
