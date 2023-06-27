@@ -72,7 +72,7 @@ Day 2 - **Saturday July 1, 6pm-10pm Mountain Time**
 > 
 2. Include a screenshot of the end-game scoreboard for verification. Your team will be shortly updated in the `Roster Table`.
 3. Challenge another team from the `Roster Table` that has the same number of players as you.
-4. You may start your match as soon as both teams are ready, then submit your game results with the same format as earlier.
+4. You may start your match as soon as both teams are ready. Submit your game results in the same format as earlier.
 5. **You are done for the day once you have a team of 5**. Stay in contact with your team and be back for your 5v5 match tomorrow at 6pm MT.
 
 ## Task 4 - 5v5 Matches
