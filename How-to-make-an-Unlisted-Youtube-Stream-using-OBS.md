@@ -1,4 +1,4 @@
-> **Disclaimer: This is a sample document for @gabe-a1's technical writing portfolio. @gabe-a1 is not affiliated with Youtube or OBS. This document is for example purposes only, and content may be incorrect/outdated as of June 24, 2023.**
+
 
 # Concept - How to make an Unlisted Youtube Stream with OBS
 OBS is a free software for recording gameplay and other media on your desktop. Long OBS recordings can take up significant disk space on your computer, but you can avoid this by storing your recordings as an _Unlisted_ Stream Replay on Youtube. The Unlisted privacy setting hides your livestream/recording to the public while still allowing it to be shared with a link.
