@@ -4,7 +4,7 @@ Red Key is a free, solo entry Valorant tournament inspired by the Blue Lock Riva
 
 | Tournament Phase | Description |
 | --- | ---  |
-| **Phase 1** | A mechanical test that pairs you with a similarly skilled duo for the Rival Games.  |
+| **Phase 1** | A mechanical test that pairs you with a similarly skilled duo for the Rival Matches.  |
 | **Phase 2** | A series of Swiftplay matches. After each win, steal an opposing player to join your team until you assemble a 5-man. *Ex.* `2v2>3v3>4v4`|
 |**Phase 3**| A traditional tournament bracket with the remaining 5-mans to win the cash prize. |
 
