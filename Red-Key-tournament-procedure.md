@@ -9,7 +9,7 @@ Red Key is a free, solo entry Valorant tournament inspired by the Blue Lock Riva
 |**Phase 3**| A traditional tournament bracket with the remaining 5-mans to win the cash prize. |
 
 # Red Key player procedure
-## Phase 1 - Duo assignment match
+## Phase 1 - Skills test
 ### Task: play a preliminary Team Deathmatch (TDM) that pairs you with a similarly skilled duo for the Rival Matches. 
 
 1. Add the `redkey#????` Valorant account posted in #stage-announcements.
