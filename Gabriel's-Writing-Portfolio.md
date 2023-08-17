@@ -4,7 +4,7 @@ Thank you for taking the time to view my writing samples.
 
 ### **Project 1**: [Red Key tournament procedure](https://github.com/gabe-a1/tw-portfolio/wiki/Red-Key-Tournament-Procedure)
 
-**Context**: This procedure document was used to run an online gaming tournament of over 100 contestants through a Discord server. This tournament format had never been done before, so I created original logistical plans and resources to help contestants understand the tournament system and use its resources properly. 
+**Context**: This procedure document was used to run an online gaming tournament of over 100 contestants through a Discord server. This tournament format had never been done before, so I created original logistical plans and documents to help contestants understand the tournament system and use its resources properly. 
 
 
 ### **Project 2**: [How to make an unlisted YouTube stream using OBS](https://github.com/gabe-a1/tw-portfolio/wiki/How-to-make-an-Unlisted-Youtube-Stream-using-OBS)
