@@ -1,5 +1,5 @@
 # What is Red Key?
-Red Key is a free, solo-entry Valorant tournament inspired by the Blue Lock Rivalry Battles. In this 3-Phase tournament, contestants come as a solo, recruit strong teammates, then lead their new team to the cash prize.
+Red Key is a free, solo-entry Valorant tournament inspired by the Blue Lock Rivalry Battles. In this 3-phase tournament, contestants come as a solo, recruit strong teammates, then lead their new team to the cash prize.
 
 
 | Tournament Phase | Description |
